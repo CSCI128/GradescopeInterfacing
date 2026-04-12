@@ -1,5 +1,5 @@
-assignment_name="Studio01_NameAge"
-semester="S26"
+assignment_name="Studio01_ChocolateBar"
+semester="S25"
 
 [config]
     impl_to_use="Python"
@@ -20,7 +20,10 @@ semester="S26"
 [config.python]
     
 [build]
-    use_starter_code=false
+
+    # Things that need to be considered when building
+    use_starter_code=true
+    starter_code_source="./starter_code/submission.py"
     use_data_files=false
     
     allow_private=true
@@ -28,8 +31,8 @@ semester="S26"
     build_student=true
 
     build_gradescope=true
-    build_prairie_learn=false
 
     student_work_folder="student_work"
     private_tests_regex='^test_private_?\w*\.py$'
     public_tests_regex='^test_public_?\w*\.py$'
+
